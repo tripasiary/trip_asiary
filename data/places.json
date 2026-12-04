@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-18T14:39:06+00:00",
+  "updated_at": "2026-12-04T08:53:27+00:00",
   "places": [
     {
       "id": "G001",
@@ -806,6 +806,58 @@
       "blog_url": "https://blog.naver.com/trip_asiary/224476276399",
       "description": "",
       "source": "visited"
+    },
+    {
+      "id": "G063",
+      "city": "계림·양숴",
+      "area": "계림",
+      "category": "카페",
+      "name": "아마수작(계림)",
+      "local_name": "阿嬷手作(桂林万象城店)",
+      "address": "",
+      "map_url": "https://www.amap.com/ssr/place/B0FFLLC4DR?id=B0FFLLC4DR&name=%E9%98%BF%E5%AC%B7%E6%89%8B%E4%BD%9C(%E6%A1%82%E6%9E%97%E4%B8%87%E8%B1%A1%E5%9F%8E%E5%BA%97)",
+      "blog_url": "https://blog.naver.com/trip_asiary/224490705395",
+      "description": "",
+      "source": "visited"
+    },
+    {
+      "id": "G064",
+      "city": "계림·양숴",
+      "area": "계림",
+      "category": "카페",
+      "name": "구이차산(계림)",
+      "local_name": "桂茶山（正阳步行街店）",
+      "address": "",
+      "map_url": "https://www.amap.com/ssr/place/B0LK0D8F4D?id=B0LK0D8F4D&name=%E6%A1%82%E8%8C%B6%E5%B1%B1(%E6%AD%A3%E9%98%B3%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97)",
+      "blog_url": "https://blog.naver.com/trip_asiary/224490705395",
+      "description": "",
+      "source": "visited"
+    },
+    {
+      "id": "G065",
+      "city": "계림·양숴",
+      "area": "양숴",
+      "category": "카페",
+      "name": "구이차산(양숴)",
+      "local_name": "桂茶山·桂花鲜奶茶(益田店)",
+      "address": "",
+      "map_url": "https://www.amap.com/ssr/place/B0LBY7P3PX",
+      "blog_url": "https://blog.naver.com/trip_asiary/224490705395",
+      "description": "",
+      "source": "visited"
+    },
+    {
+      "id": "G066",
+      "city": "계림·양숴",
+      "area": "양숴",
+      "category": "카페",
+      "name": "월하차백(양숴)",
+      "local_name": "月下茶白(西街步行街店)",
+      "address": "",
+      "map_url": "https://www.amap.com/ssr/place/B0I29AKUIX?id=B0I29AKUIX&name=%E6%9C%88%E4%B8%8B%E8%8C%B6%E7%99%BD(%E8%A5%BF%E8%A1%97%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97)",
+      "blog_url": "https://blog.naver.com/trip_asiary/224490705395",
+      "description": "",
+      "source": "researched"
     }
   ]
 }
