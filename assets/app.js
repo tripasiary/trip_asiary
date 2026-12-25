@@ -23,7 +23,10 @@ function track(eventName, params = {}) {
   if (typeof window.gtag !== 'function') return;
 
   try {
-    window.gtag('event', eventName, params);
+    window.gtag('event', eventName, {
+      ...params,
+      debug_mode: true
+    });
   } catch (error) {
     console.warn('GA4 이벤트 전송 실패:', error);
   }
