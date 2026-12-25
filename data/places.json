@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T08:53:27+00:00",
+  "updated_at": "2026-12-25T05:25:56+00:00",
   "places": [
     {
       "id": "G001",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "교통",
       "name": "구이린량장국제공항",
@@ -11,12 +11,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/kHzkcY21f3DN",
       "blog_url": "https://blog.naver.com/trip_asiary/224474430748",
-      "description": "새벽도착시 공항버스 인당 20위안에 타실 수 있어요!",
+      "description": "새벽 도착에도 공항버스 이용 가능! 저는 1인 20위안에 시내로 갔어요.",
       "source": "visited"
     },
     {
       "id": "G002",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "교통",
       "name": "공항버스 5번정류장",
@@ -24,25 +24,25 @@
       "address": "",
       "map_url": "https://surl.amap.com/2LLVY8AGm3cL",
       "blog_url": "https://blog.naver.com/trip_asiary/224468626828",
-      "description": "완샹청",
+      "description": "완샹청 근처 하차 지점! 쇼핑몰 쪽에 숙소가 있다면 확인하세요.",
       "source": "visited"
     },
     {
       "id": "G003",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "교통",
-      "name": "공항버스 6번정류장",
-      "local_name": "琴潭汽车客运站(계림역근처)",
+      "name": "공항버스 6번정류장(계림역근처)",
+      "local_name": "琴潭汽车客运站",
       "address": "",
       "map_url": "https://surl.amap.com/2H63EsF4J2QY",
       "blog_url": "https://blog.naver.com/trip_asiary/224468626828",
-      "description": "",
+      "description": "친탄버스터미널 인근 정류장! 시외버스 환승 동선을 확인하세요.",
       "source": "visited"
     },
     {
       "id": "G004",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "교통",
       "name": "공항버스 7번정류장",
@@ -50,12 +50,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2Si03iHUAbyl",
       "blog_url": "https://blog.naver.com/trip_asiary/224468626828",
-      "description": "",
+      "description": "계림민항빌딩 하차 지점! 시내 숙소까지의 거리를 확인하세요.",
       "source": "visited"
     },
     {
       "id": "G005",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "교통",
       "name": "공항버스 8번정류장",
@@ -63,12 +63,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2SnUAhICX0Es",
       "blog_url": "https://blog.naver.com/trip_asiary/224468626828",
-      "description": "",
+      "description": "칠성공원 인근 정류장! 관광지 근처에 숙박한다면 참고하세요.",
       "source": "visited"
     },
     {
       "id": "G006",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "교통",
       "name": "계림역",
@@ -76,12 +76,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2xhYyJpQ1p7p9",
       "blog_url": "https://blog.naver.com/trip_asiary/224468827869",
-      "description": "",
+      "description": "시내 접근성이 좋은 기차역! 계림북역·서역과 혼동하지 마세요.",
       "source": "visited"
     },
     {
       "id": "G007",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "교통",
       "name": "계림북역",
@@ -89,12 +89,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/3mbEsqa82vq",
       "blog_url": "https://blog.naver.com/trip_asiary/224468827869",
-      "description": "",
+      "description": "계림역과 다른 기차역이에요! 예매한 열차의 출발역을 확인하세요.",
       "source": "researched"
     },
     {
       "id": "G008",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "교통",
       "name": "계림서역",
@@ -102,12 +102,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/35gxDhlEffOw",
       "blog_url": "https://blog.naver.com/trip_asiary/224468827869",
-      "description": "",
+      "description": "시내와 거리가 있는 편이라 기차 전후 이동시간을 넉넉히 잡으세요.",
       "source": "researched"
     },
     {
       "id": "G009",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "일월쌍탑",
@@ -115,12 +115,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/1s7OKNxQ15gUW",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "낮보다 조명이 켜진 밤을 추천! 외부 감상은 무료, 탑 내부는 유료예요.",
       "source": "visited"
     },
     {
       "id": "G010",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "상비산 코끼리바위",
@@ -128,12 +128,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2JC6EfrIw5mm",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "계림 대표 관광지! 무료 입장이지만 사전 예약 여부를 확인하세요.",
       "source": "visited"
     },
     {
       "id": "G011",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "보현탑",
@@ -141,12 +141,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2JB0uYKeP4hF",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "코끼리바위 위쪽에 있는 탑! 산책과 오르막길 시간도 고려하세요.",
       "source": "visited"
     },
     {
       "id": "G012",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "코끼리바위보는곳",
@@ -154,12 +154,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2JVumOjwJfmK",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "코끼리 코 모양이 보이는 각도에서 계림 대표 인증샷을 남겨보세요!",
       "source": "visited"
     },
     {
       "id": "G013",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "숙소",
       "name": "Guilin Travel light Inn (Railway Station Xiangshan Park Branch)",
@@ -167,12 +167,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2KbEE3RgE6PI",
       "blog_url": "https://blog.naver.com/trip_asiary/224468760143",
-      "description": "",
+      "description": "계림역 근처 가성비 숙소! 저는 도미토리 1박 8,264원에 예약했어요.",
       "source": "visited"
     },
     {
       "id": "G014",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "정양보행가",
@@ -180,12 +180,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2EheuNwm1m1XJ",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "저녁에 조명이 켜지면 더욱 예뻐요! 먹거리와 쇼핑을 함께 즐겨보세요.",
       "source": "visited"
     },
     {
       "id": "G015",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "동서항거리",
@@ -193,12 +193,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2osGkBwe1l8ok",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "전통 건축물과 야경이 매력적인 거리! 소요루와 함께 방문하세요.",
       "source": "visited"
     },
     {
       "id": "G016",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "정강왕성독수봉(정문)",
@@ -206,12 +206,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2G66vG4aJ4Y0",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "독수봉에서 계림 시내를 내려다볼 수 있어요! 입장권 가격을 비교하세요.",
       "source": "visited"
     },
     {
       "id": "G017",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "소요루(버스정류장)",
@@ -219,12 +219,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2KSikCLoM7ed",
       "blog_url": "",
-      "description": "근처 건물 예뻐요!!( 저녁에 불들어와여!)",
+      "description": "무료로 올라가 계림 시내를 바라볼 수 있는 전망 명소예요!",
       "source": "visited"
     },
     {
       "id": "G018",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "첩채산",
@@ -232,12 +232,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/yOYBdPEja6w",
       "blog_url": "https://blog.naver.com/trip_asiary/224474430748",
-      "description": "",
+      "description": "계림 시내 풍경을 내려다보기 좋은 산! 편한 운동화를 추천해요.",
       "source": "visited"
     },
     {
       "id": "G019",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "칠성공원",
@@ -245,12 +245,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/lJBpR90dduy",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "화교·낙타산 등 볼거리가 많아요! 여유 있는 관람 시간을 추천해요.",
       "source": "visited"
     },
     {
       "id": "G020",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "화교(칠성공원)",
@@ -258,12 +258,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2L9EZapAhbtp",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "칠성공원에 있는 아름다운 전통 다리! 산책하며 사진 남기기 좋아요.",
       "source": "visited"
     },
     {
       "id": "G021",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "칠성공원 낙타산",
@@ -271,12 +271,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/lNpm12adcYb",
       "blog_url": "https://blog.naver.com/trip_asiary/224481216324",
-      "description": "",
+      "description": "낙타를 닮은 바위산! 칠성공원의 대표적인 인증샷 장소예요.",
       "source": "visited"
     },
     {
       "id": "G022",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "계림동물원",
@@ -284,12 +284,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2LbezEu6P2AE",
       "blog_url": "",
-      "description": "",
+      "description": "칠성공원 안에 있어요! 동물원 입장료는 별도로 확인하세요.",
       "source": "researched"
     },
     {
       "id": "G023",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "관광",
       "name": "노적암(루디옌)",
@@ -297,12 +297,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/HTCygn4Z0JN",
       "blog_url": "",
-      "description": "",
+      "description": "화려한 조명이 특징인 종유석 동굴! 양숴 은자암과 비교해 보세요.",
       "source": "visited"
     },
     {
       "id": "G024",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "쇼핑",
       "name": "철서시장",
@@ -310,12 +310,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2LAUUWe689xi",
       "blog_url": "",
-      "description": "",
+      "description": "이른 아침부터 문을 여는 현지 재래시장! 로컬 분위기를 느껴보세요.",
       "source": "researched"
     },
     {
       "id": "G025",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "교통",
       "name": "친탄버스터미널",
@@ -323,12 +323,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2H63EsF4J2QY",
       "blog_url": "https://blog.naver.com/trip_asiary/224468827869",
-      "description": "",
+      "description": "구이린 시내 버스터미널! 목적지별 출발 터미널을 꼭 확인하세요.",
       "source": "researched"
     },
     {
       "id": "G026",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "쇼핑",
       "name": "계림완샹청",
@@ -336,12 +336,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2LLVY8AGm3cL",
       "blog_url": "",
-      "description": "",
+      "description": "월마트·KKV·아마수작까지! 쇼핑과 밀크티를 한 번에 해결하세요.",
       "source": "visited"
     },
     {
       "id": "G027",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "쇼핑",
       "name": "구이린커스제이광장",
@@ -349,12 +349,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2LPZbjmq1y3A6",
       "blog_url": "",
-      "description": "지하1층 따룬파 마트 있어요!",
+      "description": "대형마트 따룬파가 있는 쇼핑 광장! 여행 중 장보기에도 좋아요.",
       "source": "visited"
     },
     {
       "id": "G028",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "교통",
       "name": "양숴역",
@@ -362,12 +362,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/i2TEj9Ud9Ot",
       "blog_url": "",
-      "description": "",
+      "description": "역 이름은 양숴지만 서가에서는 멀어요! 싱핑고진과 가까운 편이에요.",
       "source": "researched"
     },
     {
       "id": "G029",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "흥평고진(싱핑)",
@@ -375,12 +375,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/tCdlwOa1mdb2",
       "blog_url": "https://blog.naver.com/trip_asiary/224470639555",
-      "description": "",
+      "description": "20위안 지폐 배경지와 가까워요! 고진을 구경한 뒤 함께 방문하세요.",
       "source": "visited"
     },
     {
       "id": "G030",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "노채산",
@@ -388,12 +388,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/3zndS5ts1l9Yo",
       "blog_url": "",
-      "description": "",
+      "description": "이강 풍경을 내려다보는 산! 경사가 가파르니 비 오는 날은 피하세요.",
       "source": "researched"
     },
     {
       "id": "G031",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "상공산 전망대",
@@ -401,12 +401,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/6S34YLk1x9ja",
       "blog_url": "",
-      "description": "",
+      "description": "굽이치는 이강을 한눈에! 일출·일몰 투어의 교통편을 비교해 보세요.",
       "source": "researched"
     },
     {
       "id": "G032",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "20위안 전망대",
@@ -414,12 +414,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/uw2CJH0Bf6P",
       "blog_url": "https://blog.naver.com/trip_asiary/224470639555",
-      "description": "싱핑에서 걸어가는길에 여러 곳에서 사진 찍으시더라고요!",
+      "description": "중국 20위안 지폐 속 바로 그 풍경! 싱핑고진에서 도보 약 15분이에요.",
       "source": "visited"
     },
     {
       "id": "G033",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "이강뗏목투어선착장",
@@ -427,12 +427,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2MM4pDvYi7Yt",
       "blog_url": "https://blog.naver.com/trip_asiary/224469475117",
-      "description": "",
+      "description": "우룽허와 달리 모터식 뗏목이에요! 왕복·편도 코스를 꼭 확인하세요.",
       "source": "visited"
     },
     {
       "id": "G034",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "구마화산풍경구",
@@ -440,12 +440,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/hGBRIHAie85",
       "blog_url": "https://blog.naver.com/trip_asiary/224469555316",
-      "description": "",
+      "description": "절벽에 숨어 있는 아홉 마리 말을 찾아보세요! 이강의 유명한 볼거리예요.",
       "source": "visited"
     },
     {
       "id": "G035",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "이강유람선 종착지",
@@ -453,12 +453,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/LYCj88a7bwQ",
       "blog_url": "",
-      "description": "",
+      "description": "계림에서 출발한 유람선의 양숴 하선 지점! 서가까지 이동 동선을 확인하세요.",
       "source": "researched"
     },
     {
       "id": "G036",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "서가(외국인거리)",
@@ -466,12 +466,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2COfVhgG11fag",
       "blog_url": "https://blog.naver.com/trip_asiary/224474469353",
-      "description": "오후 7시 이후 점등",
+      "description": "양숴의 대표 번화가! 낮보다 조명이 켜지는 저녁 방문을 추천해요.",
       "source": "visited"
     },
     {
       "id": "G037",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "숙소",
       "name": "구이린 수쉐 트리하우스 호텔",
@@ -479,12 +479,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2NsylZrsa8jb",
       "blog_url": "https://blog.naver.com/trip_asiary/224473279367",
-      "description": "",
+      "description": "제가 2박 49,706원에 묵은 숙소! 서가 도보 5분에 조용해서 만족했어요.",
       "source": "visited"
     },
     {
       "id": "G038",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "교통",
       "name": "양숴버스여객터미널",
@@ -492,12 +492,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2JtqdGp41w5nk",
       "blog_url": "https://blog.naver.com/trip_asiary/224468827869",
-      "description": "",
+      "description": "계림·싱핑 등으로 이동할 때 확인할 곳! 출발 시간과 탑승장을 확인하세요.",
       "source": "researched"
     },
     {
       "id": "G039",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "쇼핑",
       "name": "양삭희루(쇼핑몰)",
@@ -505,12 +505,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2O2KtYf81v2GZ",
       "blog_url": "",
-      "description": "쇼핑몰은 계림시내가서 가세요ㅠㅠ",
+      "description": "귀여운 핑크팬더 포토존이 있어요! 서가 구경과 함께 들러보세요.",
       "source": "visited"
     },
     {
       "id": "G040",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "인상유삼저",
@@ -518,12 +518,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/fvGj6DM1n8nU",
       "blog_url": "https://blog.naver.com/trip_asiary/224473356445",
-      "description": "20:00 - 21:10 (70분), 출발 40분전(막힘)",
+      "description": "이강을 무대로 펼쳐지는 야외 공연! 교통 체증을 고려해 일찍 출발하세요.",
       "source": "researched"
     },
     {
       "id": "G041",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "푸리교",
@@ -531,12 +531,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2CjjAlMi94qJ",
       "blog_url": "https://blog.naver.com/trip_asiary/224472349518",
-      "description": "",
+      "description": "우룽허 상류에 있는 아름다운 아치형 돌다리! 사진 촬영을 추천해요.",
       "source": "visited"
     },
     {
       "id": "G042",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "금룡교 부두",
@@ -544,12 +544,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/hJfS3Km1u8G8",
       "blog_url": "https://blog.naver.com/trip_asiary/224469382606",
-      "description": "1번코스출발",
+      "description": "우룽허 긴 코스 출발지! 구선까지 약 70분, 뗏목 한 척에 320위안이에요.",
       "source": "visited"
     },
     {
       "id": "G043",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "구선 종합 부두",
@@ -557,12 +557,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2P04APTk17cNu",
       "blog_url": "https://blog.naver.com/trip_asiary/224469382606",
-      "description": "1번코스도착",
+      "description": "금룡교에서 출발하는 뗏목의 도착지! 돌아갈 교통편을 미리 정하세요.",
       "source": "visited"
     },
     {
       "id": "G044",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "우롱교",
@@ -570,12 +570,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2pONuHOej2YD",
       "blog_url": "https://blog.naver.com/trip_asiary/224472349518",
-      "description": "우롱교보다 푸리교가 좀 더 유명한 관광지에요",
+      "description": "우룽허 상류의 오래된 돌다리! 밤에도 가봤지만 낮 방문을 추천해요.",
       "source": "visited"
     },
     {
       "id": "G045",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "카페",
       "name": "장선생의 트리하우스",
@@ -583,12 +583,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2P9zvxC2afww",
       "blog_url": "https://blog.naver.com/trip_asiary/224472225332",
-      "description": "",
+      "description": "2025년 철거 보도가 있었던 카페! 재개장 여부를 확인하고 방문하세요.",
       "source": "researched"
     },
     {
       "id": "G046",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "카페",
       "name": "무라카미 하루키 카페",
@@ -596,12 +596,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2Pszp9cuIciF",
       "blog_url": "https://blog.naver.com/trip_asiary/224472225332",
-      "description": "",
+      "description": "큰 나무와 논밭이 어우러진 감성 카페! 사진 찍기 좋은 분위기예요.",
       "source": "researched"
     },
     {
       "id": "G047",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "카페",
       "name": "Yichi Paddy Field Cafe",
@@ -609,12 +609,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/eIaPd6a1a71V",
       "blog_url": "https://blog.naver.com/trip_asiary/224472225332",
-      "description": "",
+      "description": "논밭과 산을 배경으로 커피 한잔! 방문 전 영업 여부를 확인하세요.",
       "source": "researched"
     },
     {
       "id": "G048",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "지마부두",
@@ -622,12 +622,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2PFu90Uaqd7L",
       "blog_url": "https://blog.naver.com/trip_asiary/224469382606",
-      "description": "3번코스출발",
+      "description": "우룽허 뗏목 약 60분 코스 출발지! 2인용 뗏목 한 척에 320위안이에요.",
       "source": "researched"
     },
     {
       "id": "G049",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "수어디부두",
@@ -635,12 +635,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2PTewlLsN63h",
       "blog_url": "https://blog.naver.com/trip_asiary/224469382606",
-      "description": "4번코스출발",
+      "description": "제가 직접 탔던 추천 코스! 200위안에 약 30분간 아름다운 풍경을 즐겼어요.",
       "source": "visited"
     },
     {
       "id": "G050",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "종합부두",
@@ -648,12 +648,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2Q5l2RncOfHy",
       "blog_url": "https://blog.naver.com/trip_asiary/224469382606",
-      "description": "3,4번코스도착",
+      "description": "지마·수어디 뗏목 코스의 도착지! 하선 후 이동편을 미리 준비하세요.",
       "source": "visited"
     },
     {
       "id": "G051",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "공농교(다리)",
@@ -661,12 +661,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2r08D6euZ8C0",
       "blog_url": "https://blog.naver.com/trip_asiary/224472134511",
-      "description": "",
+      "description": "우룽허와 산봉우리가 어우러지는 풍경! 십리화랑과 함께 방문하세요.",
       "source": "visited"
     },
     {
       "id": "G052",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "십리화랑(십리갤러리)",
@@ -674,12 +674,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/v2o7YOW1edxl",
       "blog_url": "https://blog.naver.com/trip_asiary/224472134511",
-      "description": "",
+      "description": "관광지가 넓게 퍼져 있어요! 전동스쿠터나 셔틀버스를 고려해 보세요.",
       "source": "visited"
     },
     {
       "id": "G053",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "십리화랑 미니셔틀버스 매표소",
@@ -687,12 +687,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2QqedXqy1o3WD",
       "blog_url": "https://blog.naver.com/trip_asiary/224472134511",
-      "description": "진행 방향의 오른쪽 창가 추천",
+      "description": "전동스쿠터 운전이 부담스럽다면 관광용 미니셔틀을 확인하세요!",
       "source": "researched"
     },
     {
       "id": "G054",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "호나천(나비동굴)",
@@ -700,12 +700,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2sYq8Yvg1m12F",
       "blog_url": "",
-      "description": "",
+      "description": "나비 모양 동굴과 산악 관광 코스! 다른 동굴 관광지와 비교해 보세요.",
       "source": "researched"
     },
     {
       "id": "G055",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "대용수",
@@ -713,12 +713,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2QxBZ0OK1tb9S",
       "blog_url": "",
-      "description": "18위안",
+      "description": "거대한 반얀나무가 유명한 곳! 십리화랑을 여행한다면 들러보세요.",
       "source": "researched"
     },
     {
       "id": "G056",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "취룡담(종유석 동굴)",
@@ -726,12 +726,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2QQNRibU1w3N0",
       "blog_url": "",
-      "description": "70위안",
+      "description": "작은 배를 타고 동굴로 들어가는 곳! 은자암과 비교해 선택하세요.",
       "source": "researched"
     },
     {
       "id": "G057",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "월량산",
@@ -739,12 +739,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2rJlqdDsV36B",
       "blog_url": "https://blog.naver.com/trip_asiary/224472134511",
-      "description": "",
+      "description": "산에 뚫린 초승달 모양 구멍이 유명해요! 등산로 개방 여부를 확인하세요.",
       "source": "visited"
     },
     {
       "id": "G058",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "리춘마을",
@@ -752,12 +752,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/7mdvFCCt4KH",
       "blog_url": "https://blog.naver.com/trip_asiary/224472134511",
-      "description": "월량산 포토존",
+      "description": "월량산 전체를 사진에 담기 좋은 마을! 멀리서 보는 풍경도 멋져요.",
       "source": "visited"
     },
     {
       "id": "G059",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "여의봉",
@@ -765,12 +765,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2nsBOt2Oag89",
       "blog_url": "https://blog.naver.com/trip_asiary/224473356445",
-      "description": "날 좋을때 가기",
+      "description": "케이블카로 올라가 양숴의 산봉우리를 감상하세요! 맑은 날을 추천해요.",
       "source": "researched"
     },
     {
       "id": "G060",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "여의봉 유리보도",
@@ -778,12 +778,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2R13cnQK1t39W",
       "blog_url": "",
-      "description": "",
+      "description": "절벽을 따라 걷는 아찔한 유리보도! 신발 커버와 안전 수칙을 확인하세요.",
       "source": "researched"
     },
     {
       "id": "G061",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "여의봉 여의관경대",
@@ -791,12 +791,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/2RsNIHvQ309Y",
       "blog_url": "",
-      "description": "",
+      "description": "양숴의 산봉우리가 한눈에 펼쳐져요! 날씨 좋은 날 사진 촬영을 추천해요.",
       "source": "researched"
     },
     {
       "id": "G062",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "관광",
       "name": "은자암",
@@ -804,12 +804,12 @@
       "address": "",
       "map_url": "https://surl.amap.com/1lo1V02uG1YI",
       "blog_url": "https://blog.naver.com/trip_asiary/224476276399",
-      "description": "",
+      "description": "비 오는 날에도 좋은 종유석 동굴! 저는 숙소에서 입장권만 58위안에 예약했어요.",
       "source": "visited"
     },
     {
       "id": "G063",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "카페",
       "name": "아마수작(계림)",
@@ -817,12 +817,12 @@
       "address": "",
       "map_url": "https://www.amap.com/ssr/place/B0FFLLC4DR?id=B0FFLLC4DR&name=%E9%98%BF%E5%AC%B7%E6%89%8B%E4%BD%9C(%E6%A1%82%E6%9E%97%E4%B8%87%E8%B1%A1%E5%9F%8E%E5%BA%97)",
       "blog_url": "https://blog.naver.com/trip_asiary/224490705395",
-      "description": "",
+      "description": "광시에서 시작한 유명 밀크티 브랜드! 가격은 비교적 높은 편이에요.",
       "source": "visited"
     },
     {
       "id": "G064",
-      "city": "계림·양숴",
+      "city": "계림",
       "area": "계림",
       "category": "카페",
       "name": "구이차산(계림)",
@@ -830,12 +830,12 @@
       "address": "",
       "map_url": "https://www.amap.com/ssr/place/B0LK0D8F4D?id=B0LK0D8F4D&name=%E6%A1%82%E8%8C%B6%E5%B1%B1(%E6%AD%A3%E9%98%B3%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97)",
       "blog_url": "https://blog.naver.com/trip_asiary/224490705395",
-      "description": "",
+      "description": "물소 우유와 금계화 밀크티가 특징! 계림의 특색을 느끼기 좋아요.",
       "source": "visited"
     },
     {
       "id": "G065",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "카페",
       "name": "구이차산(양숴)",
@@ -843,12 +843,12 @@
       "address": "",
       "map_url": "https://www.amap.com/ssr/place/B0LBY7P3PX",
       "blog_url": "https://blog.naver.com/trip_asiary/224490705395",
-      "description": "",
+      "description": "직접 마셔보고 만족했던 밀크티! 아마수작보다 개인적으로 추천해요.",
       "source": "visited"
     },
     {
       "id": "G066",
-      "city": "계림·양숴",
+      "city": "양숴",
       "area": "양숴",
       "category": "카페",
       "name": "월하차백(양숴)",
@@ -856,7 +856,7 @@
       "address": "",
       "map_url": "https://www.amap.com/ssr/place/B0I29AKUIX?id=B0I29AKUIX&name=%E6%9C%88%E4%B8%8B%E8%8C%B6%E7%99%BD(%E8%A5%BF%E8%A1%97%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97)",
       "blog_url": "https://blog.naver.com/trip_asiary/224490705395",
-      "description": "",
+      "description": "양숴 서가에 있는 밀크티 브랜드! 거리 구경 중 들러보기 좋아요.",
       "source": "researched"
     }
   ]
