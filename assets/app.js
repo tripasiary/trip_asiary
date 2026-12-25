@@ -344,10 +344,11 @@ $('search').addEventListener('input', e => {
     lastTrackedSearch = normalized;
 
     track('place_search', {
-      result_count: getFilteredPlaces().length,
-      city: state.city,
-      category: state.category
-    });
+  search_term: query,
+  result_count: getFilteredPlaces().length,
+  city: state.city,
+  category: state.category
+});
 
   }, 1000);
 });
